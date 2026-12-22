@@ -8,14 +8,11 @@ export const Header: React.FC = () => {
   const navigate = useNavigate();
   const location = useLocation();
 
-  // Exactly matching the screenshot navigation:
-  // Learn more about the lab · Meet our team · Explore research projects · See publications · Lab news · Contact information
+  // Meet our team · Explore research projects · See publications · Contact information
   const navLinks = [
-    { to: '/about', label: 'Learn more about the lab' },
     { to: '/team', label: 'Meet our team' },
     { to: '/research', label: 'Explore research projects' },
     { to: '/publications', label: 'See publications' },
-    { to: '/news', label: 'Lab news' },
     { to: '/contact', label: 'Contact information' },
   ];
 

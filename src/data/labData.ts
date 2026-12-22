@@ -3,7 +3,7 @@ export interface TeamMember {
   name: string;
   role: string;
   title: string;
-  category: 'pi' | 'coordinator' | 'phd' | 'master';
+  category: 'pi' | 'phd' | 'master';
   photo: string;
   cardPhoto?: string;
   photoPosition?: string;
@@ -47,24 +47,6 @@ export interface Publication {
   doi?: string;
   scholarUrl?: string;
   abstract?: string;
-}
-
-export interface NewsItem {
-  id: string;
-  code: string;
-  date: string;
-  category:
-    | 'Presentations & Conferences'
-    | 'Grants & Fellowships'
-    | 'New Positions & Admissions'
-    | 'New Lab Members'
-    | 'Other Updates';
-  where: string;
-  who: string;
-  content: string;
-  photos?: string[];
-  link?: string;
-  relatedProject?: string;
 }
 
 export interface CollaboratorLab {
@@ -189,40 +171,13 @@ export const TEAM_MEMBERS: TeamMember[] = [
     email: 'hwang305@umn.edu',
   },
   {
-    id: 'yoojeong-son',
-    name: 'YooJeong Son',
-    role: 'Lab coordinator · Ph.D. student',
-    title: 'Department of Educational Psychology, University of Minnesota',
-    category: 'coordinator',
-    photo: './assets/yoojeong-son.webp',
-    cardPhoto: './assets/aistudio/yoojeong-son.webp',
-    photoPosition: '35% 35%',
-    oneSentence:
-      'I study K-12 students’ reading comprehension across print, online, and AI-mediated environments, with a focus on designing interventions and examining the underlying psychological factors that influence their comprehension.',
-    bio: 'YooJeong was an elementary school teacher. Building on her experience, she is interested in bridging research and classroom practice by translating research findings into educational practices in K-12 settings. Her research mainly focuses on:',
-    researchInterests: [
-      'Content area literacy to build robust knowledge',
-      'Online evaluation on multimodal and AI generated information',
-      'Child-AI interaction during reading and writing',
-    ],
-    currentProjects: [
-      'Knowledge revision: Read-Aloud Instruction for SciencE Learning (RAISE Learning)',
-      'Lateral reading intervention',
-      'Standards of Coherence: Measurement development studies',
-      'Supporting AI literacy within content-rich literacy instruction: Content-rich Literacy and AI literacy via Project-based learning (CLAP)',
-      'Systematic review on digital reading comprehension',
-    ],
-    lifeOutsideWork: 'I enjoy spending time in nature and going camping.',
-    email: 'son06252@umn.edu',
-  },
-  {
     id: 'yulu-sun',
     name: 'Yulu Sun',
     role: 'Ph.D. Student',
     title: 'Ph.D. Student · Department of Educational Psychology',
     category: 'phd',
-    photo: './assets/yulu-sun.webp',
-    cardPhoto: './assets/aistudio/yulu-sun.webp',
+    photo: './assets/aistudio/Yulu_df3ed898.png',
+    cardPhoto: './assets/aistudio/Yulu_df3ed898.png',
     oneSentence:
       'My research focuses on bridging psychological research and educational practice to improve children’s reading and learning, particularly among children with developmental dyslexia.',
     bio: 'Yulu investigates the cognitive mechanisms underlying reading and learning in typical and atypical childhood development. She also examines how literacy interactions with educational stakeholders shape children’s language and cognitive growth.',
@@ -244,8 +199,9 @@ export const TEAM_MEMBERS: TeamMember[] = [
     role: 'Master’s Student',
     title: 'Master’s Student · Department of Educational Psychology',
     category: 'master',
-    photo: './assets/jianjian-wu.webp',
-    cardPhoto: './assets/aistudio/jianjian-wu.webp',
+    photo: './assets/aistudio/Jianjian_56c4670b.png',
+    cardPhoto: './assets/aistudio/Jianjian_56c4670b.png',
+    photoPosition: 'center top',
     oneSentence:
       'I study reading comprehension and literacy teacher education because I see reading as a particularly meaningful way to support intellectual growth and personal flourishing, and I believe the vital importance of the role of teachers in children’s academic and social-emotional development.',
     bio: 'Jianjian is interested in teachers’ roles in children’s academic and social-emotional development. Her work includes support for an international project involving elementary students in South Korea, including survey data entry and practical reports for teachers and parents.',
@@ -270,8 +226,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
     role: 'Master’s Student',
     title: 'Master’s Student · Department of Educational Psychology',
     category: 'master',
-    photo: './assets/kiera-rosenberg.webp',
-    cardPhoto: './assets/aistudio/kiera-rosenberg.webp',
+    photo: './assets/aistudio/Kiera_d037d9de.png',
+    cardPhoto: './assets/aistudio/Kiera_d037d9de.png',
     oneSentence:
       'I study the intersection of math and language because I believe that cognition in these fields are more related than we think',
     bio: 'Kiera examines numerical and linguistic meaning-making, cross-cultural differences in cognition, and the role of reading comprehension in mathematics.',
@@ -302,7 +258,7 @@ export const RESEARCH_PROJECTS: ResearchProject[] = [
     fullDesc:
       'Standards of coherence are the implicit and explicit criteria readers use to evaluate whether their understanding of the text is sufficient to meet their reading goals. We develop and validate measures for standards of coherence and examine individual and developmental differences in them (e.g., Hwang et al., 2025 August).',
     citation: 'Hwang et al., 2025 August',
-    leadMembers: ['HyeJin Hwang, Ph.D.', 'YooJeong Son', 'Jianjian Wu'],
+    leadMembers: ['HyeJin Hwang, Ph.D.', 'Jianjian Wu'],
     tags: ['Reading Comprehension', 'Measurement Development', 'Cognitive Processes'],
   },
   {
@@ -315,7 +271,7 @@ export const RESEARCH_PROJECTS: ResearchProject[] = [
     fullDesc:
       'We investigate heterogeneity in literacy (e.g., word recognition) and language development (e.g., vocabulary) and their contribution to reading comprehension and content learning (e.g., Hwang et al., 2026; Shen & Hwang, 2026). This work includes review studies on digital reading comprehension.',
     citation: 'Hwang et al., 2026; Shen & Hwang, 2026',
-    leadMembers: ['HyeJin Hwang, Ph.D.', 'YooJeong Son', 'Kiera Rosenberg'],
+    leadMembers: ['HyeJin Hwang, Ph.D.', 'Kiera Rosenberg'],
     tags: ['Literacy', 'Vocabulary', 'Digital Reading', 'Multilingualism'],
   },
   {
@@ -326,9 +282,9 @@ export const RESEARCH_PROJECTS: ResearchProject[] = [
     shortDesc:
       'Students increasingly interact with online texts to learn. Lateral reading is an online reading strategy to detect misinformation.',
     fullDesc:
-      'Students increasingly interact with online texts to learn. As such, it is critical to support online reading strategies. Lateral reading is an online reading strategy to detect misinformation. We design and test an intervention for lateral reading for upper-elementary students (e.g., Son et al., 2026, July, ST&D).',
+      'Students increasingly interact with online texts to learn. As such, it is critical to support online reading strategies. Lateral reading is an online reading strategy to detect misinformation. We design and test an intervention for lateral reading for upper-elementary students.',
     citation: 'Son et al., 2026, July, ST&D',
-    leadMembers: ['YooJeong Son', 'HyeJin Hwang, Ph.D.'],
+    leadMembers: ['HyeJin Hwang, Ph.D.'],
     tags: ['Online Literacy', 'Misinformation', 'Intervention', 'Elementary Education'],
   },
   {
@@ -339,9 +295,9 @@ export const RESEARCH_PROJECTS: ResearchProject[] = [
     shortDesc:
       'We investigate approaches to supporting AI literacy during content-rich literacy instruction, including Project CLAP.',
     fullDesc:
-      'We investigate approaches to supporting AI literacy during content-rich literacy instruction. This work includes Content-rich Literacy and AI literacy via Project-based learning (CLAP; e.g., Son et al., 2027, April, AERA).',
+      'We investigate approaches to supporting AI literacy during content-rich literacy instruction. This work includes Content-rich Literacy and AI literacy via Project-based learning.',
     citation: 'Son et al., 2027, April, AERA',
-    leadMembers: ['HyeJin Hwang, Ph.D.', 'YooJeong Son'],
+    leadMembers: ['HyeJin Hwang, Ph.D.'],
     tags: ['AI Literacy', 'Project-Based Learning', 'Content-Rich Literacy'],
   },
   {
@@ -354,7 +310,7 @@ export const RESEARCH_PROJECTS: ResearchProject[] = [
     fullDesc:
       'Knowledge revision supports knowledge building. We design and examine interventions to support students’ knowledge revision during literacy instruction. This includes a project titled Read-Aloud Instruction for SciencE Learning (RAISE Learning; e.g., Hwang et al., 2026).',
     citation: 'Hwang et al., 2026',
-    leadMembers: ['HyeJin Hwang, Ph.D.', 'YooJeong Son'],
+    leadMembers: ['HyeJin Hwang, Ph.D.'],
     tags: ['Knowledge Revision', 'Science Learning', 'Read-Aloud Instruction'],
   },
   {
@@ -476,6 +432,11 @@ export const COLLABORATORS: CollaboratorPerson[] = [
     title: 'Assistant Professor',
     affiliation: 'Johns Hopkins University',
     link: 'https://education.jhu.edu/directory/ye-shen-phd/',
+  },
+  {
+    name: 'Jasmine Kim',
+    title: 'PISA Reading Analyst',
+    affiliation: 'Organisation for Economic Co-operation and Development (OECD)',
   },
 ];
 
@@ -604,126 +565,5 @@ export const PUBLICATIONS: Publication[] = [
     cover: './assets/journal_covers/rrq.png',
     scholarUrl: 'https://scholar.google.com/citations?user=awkmUXgAAAAJ&hl=en&oi=ao',
     abstract: 'Synthesizes theoretical models and empirical findings on how integrating science and social studies content into early reading curricula bolsters foundational reading comprehension.',
-  },
-];
-
-export const NEWS_ITEMS: NewsItem[] = [
-  {
-    id: 'news-26-6',
-    code: 'News_26_6',
-    date: 'November 4, 2026',
-    category: 'Presentations & Conferences',
-    where: 'First Year Project Report',
-    who: 'Jianjian',
-    content:
-      'Jianjian reported an updated systematic review of reading motivation among multilingual children and adolescents across multiple languages',
-    photos: ['./assets/news_photo/web/News_26_6.jpg'],
-  },
-  {
-    id: 'news-26-7',
-    code: 'News_26_7',
-    date: 'November 4, 2026',
-    category: 'Presentations & Conferences',
-    where: 'First Year Fest - Department of Educational Psychology',
-    who: 'Kiera',
-    content:
-      'Kiera discussed her progress on developing code to analyze a large dataset of keystroke logs from timed essay writing tasks',
-    photos: ['./assets/news_photo/web/News_26_7.jpg'],
-  },
-  {
-    id: 'news-26-10',
-    code: 'News_26_10',
-    date: 'October 19, 2026',
-    category: 'Other Updates',
-    where: 'Cox Campus',
-    who: 'Dr. Hwang',
-    content:
-      'The Knowledge Building for Literacy courses, developed in consultation with Drs. Hwang and Cabell, have launched on the Cox Campus!',
-    link: 'https://lms.coxcampus.org/knowledgebuilding',
-  },
-  {
-    id: 'news-26-8',
-    code: 'News_26_8',
-    date: 'October 15, 2026',
-    category: 'Grants & Fellowships',
-    where: 'UMN',
-    who: 'YooJeong',
-    content:
-      'CEHD Bruininks-Hagstrum Graduate Fellowship\nThis award is possible through the generosity and commitment of Dr. Robert Bruininks and Dr. Susan Hagstrum.',
-  },
-  {
-    id: 'news-26-4',
-    code: 'News_26_4',
-    date: 'October 7, 2026',
-    category: 'Presentations & Conferences',
-    where: 'Research colloquium - Psych Foundations and Learning Technology communities',
-    who: 'YooJeong',
-    content:
-      'YooJeong shared a research presentation titled: "Content-area Literacy and AI literacy via Project-based learning (CLAP): Experimental study".',
-    photos: ['./assets/news_photo/web/News_26_4_1.jpg', './assets/news_photo/web/News_26_4_2.jpg'],
-    relatedProject: 'Supporting AI Literacy within Content-Rich Literacy Instruction (CLAP)',
-  },
-  {
-    id: 'news-26-1',
-    code: 'News_26_1',
-    date: 'September 1, 2026',
-    category: 'New Lab Members',
-    where: 'UMN',
-    who: 'Yulu',
-    content:
-      "Yulu joined the LILAC Lab in Fall 2026 as a first-year PhD student in Psychological Foundations of Education at UMN. She earned her master's degree in Applied Psychology from Peking University, and her research interests include reading development, learning processes, and educational interventions. Welcome, Yulu!",
-  },
-  {
-    id: 'news-26-3',
-    code: 'News_26_3',
-    date: 'September 1, 2026',
-    category: 'New Positions & Admissions',
-    where: 'Sungkyunkwan University',
-    who: 'Seohyeon',
-    content:
-      'Congratulations to Seohyeon, who has joined the department of Child Psychology & Education at Sungkyunkwan University (SKKU) as an assistant professor! We wish her all the best in her new faculty role.',
-  },
-  {
-    id: 'news-26-9',
-    code: 'News_26_9',
-    date: 'September 1, 2026',
-    category: 'Grants & Fellowships',
-    where: 'UMN',
-    who: 'Yulu',
-    content:
-      'Yulu was awarded two fellowships at UMN: the Grants to Advance Graduate Education (GAGE) Fellowship and the Provost Enhancement Fellowship. Congratulations, Yulu!',
-  },
-  {
-    id: 'news-26-2',
-    code: 'News_26_2',
-    date: 'August 2026',
-    category: 'New Positions & Admissions',
-    where: 'Japan',
-    who: 'Christopher',
-    content:
-      'Christopher graduated this past spring and has started a teaching position in Japan. Congratulations, Christopher!',
-  },
-  {
-    id: 'news-26-5',
-    code: 'News_26_5',
-    date: 'July 31, 2026',
-    category: 'Presentations & Conferences',
-    where: 'ST&D',
-    who: 'YooJeong',
-    content:
-      'YooJeong shared a research presentation titled: “The Effect of Lateral Reading on Elementary Students\' Evaluation of Credibility on Digital Information” at The Society for Text & Discourse.',
-    photos: ['./assets/news_photo/web/News_26_5.jpg'],
-    relatedProject: 'Lateral Reading',
-  },
-  {
-    id: 'news-26-boeck',
-    code: 'News_26_Boeck',
-    date: 'April 20, 2026',
-    category: 'Grants & Fellowships',
-    where: 'UMN',
-    who: 'YooJeong',
-    content:
-      'The Marjorie Ann Boeck Memorial Fellowship supports one graduate student who contributes to community-based international research or experiences that demonstrates a strong commitment to global engagement. The award aims to advance and support scholarship that is collaborative, community-centered, and internationally engaged.',
-    relatedProject: 'Supporting AI Literacy within Content-Rich Literacy Instruction (CLAP)',
   },
 ];

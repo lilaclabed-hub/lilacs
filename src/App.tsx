@@ -3,12 +3,10 @@ import { HashRouter as Router, Routes, Route, useLocation } from 'react-router-d
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { HomePage } from './components/HomePage';
-import { AboutPage } from './components/AboutPage';
 import { TeamPage } from './components/TeamPage';
 import { MemberProfile } from './components/MemberProfile';
 import { ResearchPage } from './components/ResearchPage';
 import { PublicationsPage } from './components/PublicationsPage';
-import { NewsPage } from './components/NewsPage';
 import { MentoringPage } from './components/MentoringPage';
 import { ContactPage } from './components/ContactPage';
 
@@ -25,6 +23,18 @@ export default function App() {
     <Router>
       <ScrollToTop />
       <div className="min-h-screen flex flex-col bg-[#faf9f6] text-stone-900 selection:bg-purple-200 selection:text-purple-900">
+        {/* Site Move Announcement Banner */}
+        <div
+          role="status"
+          aria-live="polite"
+          className="w-full bg-[#f4effa] border-b border-[#e2d7f0] px-4 py-2.5 text-center"
+        >
+          <p className="max-w-[1140px] mx-auto text-[13.5px] sm:text-[14px] font-medium text-[#4a3668] leading-snug">
+            Our lab webpage is moving from here to be nested under a{' '}
+            <span className="font-semibold text-[#3a2658]">.umn.edu</span> URL. We will update you about the new webpage when available. Thanks!
+          </p>
+        </div>
+
         {/* Institutional Header & Top Navigation Bar */}
         <Header />
 
@@ -33,9 +43,6 @@ export default function App() {
           <Routes>
             {/* Landing Page (matches Slide 1 with only the 6 navigation buttons) */}
             <Route path="/" element={<HomePage />} />
-
-            {/* 1) Learn more about the lab (pdf 1_about lab & Slide 2) */}
-            <Route path="/about" element={<AboutPage />} />
 
             {/* 2) Meet our team (pdf 2_lab_members & Slides 3, 4, 5) */}
             <Route path="/team" element={<TeamPage />} />
@@ -50,9 +57,6 @@ export default function App() {
 
             {/* 4) View recent publications (Google Scholar citations & Slide 14) */}
             <Route path="/publications" element={<PublicationsPage />} />
-
-            {/* 5) Lab news (Slide 15 & lab project milestones) */}
-            <Route path="/news" element={<NewsPage />} />
 
             {/* Advising & Mentoring (PDF 1 & Slide 7) */}
             <Route path="/mentoring" element={<MentoringPage />} />

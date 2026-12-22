@@ -13,13 +13,11 @@ export const TeamPage: React.FC = () => {
   const [activeSection, setActiveSection] = useState(0);
 
   const director = TEAM_MEMBERS.find((m) => m.category === 'pi')!;
-  const coordinator = TEAM_MEMBERS.find((m) => m.category === 'coordinator')!;
   const phdStudents = TEAM_MEMBERS.filter((m) => m.category === 'phd');
   const masterStudents = TEAM_MEMBERS.filter((m) => m.category === 'master');
 
   const navItems = [
     { label: 'HyeJin', id: 'sec-director' },
-    { label: 'YooJeong', id: 'sec-coordinator' },
     ...phdStudents.map((m) => ({ label: m.name.split(' ')[0], id: `sec-${m.id}` })),
     ...masterStudents.map((m) => ({ label: m.name.split(' ')[0], id: `sec-${m.id}` })),
     { label: 'Collaborators', id: 'sec-collaborators' },
@@ -203,71 +201,6 @@ export const TeamPage: React.FC = () => {
             {/* Next Member Arrow matching reference site */}
             <div className="flex justify-center pt-2">
               <button
-                onClick={() => scrollToSection('sec-coordinator')}
-                className="flex items-center justify-center min-h-[32px] text-[28px] leading-none text-[#9b96a1] hover:text-[#7542b3] transition-colors cursor-pointer select-none"
-                aria-label="Next: YooJeong"
-              >
-                <span aria-hidden="true">⌄</span>
-              </button>
-            </div>
-          </div>
-        </section>
-
-        {/* 2. Lab Coordinator (YooJeong Son) */}
-        <section
-          id="sec-coordinator"
-          className="min-h-[calc(100vh-80px)] scroll-mt-20 flex flex-col justify-center py-5 sm:py-6 lg:py-8 px-4 sm:px-6 relative border-b border-stone-200/60"
-        >
-          <div className="w-[min(92%,1160px)] mx-auto space-y-3 sm:space-y-4">
-            <div className="border-b border-stone-200 pb-2.5">
-              <h2 className="text-2xl sm:text-3xl font-bold text-stone-900 tracking-tight">
-                Lab Coordinator
-              </h2>
-            </div>
-
-            <div className="bg-white rounded-3xl border border-stone-200/90 overflow-hidden shadow-xs grid grid-cols-1 lg:grid-cols-[41.7%_1fr]">
-              <div className="bg-stone-50 overflow-hidden flex items-center justify-center">
-                <img
-                  src="./assets/aistudio/yoojeong-son.webp"
-                  alt={coordinator.name}
-                  className="w-full h-full object-cover object-[35%_35%] min-h-[280px] lg:h-[48svh] lg:max-h-[500px]"
-                />
-              </div>
-
-              <div className="p-6 sm:p-8 lg:p-10 flex flex-col justify-between space-y-4">
-                <div className="space-y-3">
-                  <div>
-                    <span className="text-xs sm:text-sm text-[#7542b3] font-semibold block mb-1">
-                      Lab coordinator · Ph.D. student
-                    </span>
-                    <h3 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-stone-900 tracking-tight leading-tight">
-                      {coordinator.name}
-                    </h3>
-                    <p className="text-sm sm:text-base text-stone-600 mt-1 font-normal">
-                      Department of Educational Psychology · University of Minnesota
-                    </p>
-                  </div>
-
-                  <blockquote className="italic text-base sm:text-lg lg:text-xl text-stone-800 leading-relaxed pt-2 font-normal">
-                    “{coordinator.oneSentence}”
-                  </blockquote>
-                </div>
-
-                <div className="pt-4 border-t border-stone-200/80 flex items-center gap-6 text-sm sm:text-base">
-                  <button
-                    onClick={() => navigate(`/team/${coordinator.id}`)}
-                    className="inline-flex items-center gap-1.5 font-semibold text-[#7542b3] hover:underline cursor-pointer"
-                  >
-                    <span>Meet YooJeong</span>
-                    <span className="text-sm" aria-hidden="true">↗</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            {/* Next Member Arrow */}
-            <div className="flex justify-center pt-2">
-              <button
                 onClick={() => scrollToSection('sec-yulu-sun')}
                 className="flex items-center justify-center min-h-[32px] text-[28px] leading-none text-[#9b96a1] hover:text-[#7542b3] transition-colors cursor-pointer select-none"
                 aria-label="Next: Yulu"
@@ -278,7 +211,7 @@ export const TeamPage: React.FC = () => {
           </div>
         </section>
 
-        {/* 3. Ph.D. student (Yulu Sun) */}
+        {/* 2. Ph.D. student (Yulu Sun) */}
         {phdStudents.map((member) => (
           <section
             key={member.id}
@@ -288,7 +221,7 @@ export const TeamPage: React.FC = () => {
             <div className="w-[min(92%,1160px)] mx-auto space-y-3 sm:space-y-4">
               <div className="border-b border-stone-200 pb-2.5">
                 <h2 className="text-2xl sm:text-3xl font-bold text-stone-900 tracking-tight">
-                  Ph.D. Student
+                  Graduate Students
                 </h2>
               </div>
 
@@ -363,21 +296,13 @@ export const TeamPage: React.FC = () => {
               className="min-h-[calc(100vh-80px)] scroll-mt-20 flex flex-col justify-center py-5 sm:py-6 lg:py-8 px-4 sm:px-6 relative border-b border-stone-200/60"
             >
               <div className="w-[min(92%,1160px)] mx-auto space-y-3 sm:space-y-4">
-                {mIdx === 0 && (
-                  <div className="border-b border-stone-200 pb-2.5">
-                    <h2 className="text-2xl sm:text-3xl font-bold text-stone-900 tracking-tight">
-                      Master’s Students
-                    </h2>
-                  </div>
-                )}
-
                 <div className="bg-white rounded-3xl border border-stone-200/90 overflow-hidden shadow-xs grid grid-cols-1 lg:grid-cols-[41.7%_1fr]">
                   <div className="bg-stone-50 overflow-hidden flex items-center justify-center">
                     <img
                       src={member.cardPhoto || member.photo}
                       alt={member.name}
                       className={`w-full h-full object-cover min-h-[280px] lg:h-[48svh] lg:max-h-[500px] ${
-                        member.id === 'jianjian-wu' ? 'object-[center_42%]' : 'object-[center_35%]'
+                        member.id === 'jianjian-wu' ? 'object-top' : 'object-[center_35%]'
                       }`}
                     />
                   </div>
