@@ -53,7 +53,7 @@ export const MentoringPage: React.FC = () => {
         <div className="pt-10 border-t border-stone-200 text-base text-stone-600">
           <Link
             to="/contact"
-            className="text-purple-600 hover:text-purple-800 underline underline-offset-4 font-semibold text-lg"
+            className="text-[#9c5e76] hover:text-[#724054] underline underline-offset-4 font-semibold text-lg"
           >
             ← Contact information & prospective graduate students
           </Link>

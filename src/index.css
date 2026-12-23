@@ -1,24 +1,24 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: 'Aldhabi', serif;
-  --font-serif: 'Aldhabi', serif;
-  --font-mono: 'Aldhabi', serif;
+  --font-sans: Verdana, sans-serif;
+  --font-serif: Verdana, sans-serif;
+  --font-mono: Verdana, sans-serif;
 }
 
 @layer base {
   :root {
-    --sans: 'Aldhabi', serif;
-    --font-apple: 'Aldhabi', serif;
+    --sans: Verdana, sans-serif;
+    --font-apple: Verdana, sans-serif;
     font-size: 16px;
   }
 
   *, *::before, *::after {
-    font-family: 'Aldhabi', serif;
+    font-family: Verdana, sans-serif;
   }
 
   html, body {
-    font-family: 'Aldhabi', serif;
+    font-family: Verdana, sans-serif;
     color: #1d1d1f;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -26,12 +26,12 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Aldhabi', serif;
+    font-family: Verdana, sans-serif;
     font-feature-settings: "kern" 1;
   }
 
   button, input, textarea, select, p, span, a, li, blockquote, figcaption {
-    font-family: 'Aldhabi', serif;
+    font-family: Verdana, sans-serif;
   }
 
   /* High quality, smooth photographic rendering */

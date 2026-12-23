@@ -36,7 +36,7 @@ export const MemberProfile: React.FC = () => {
               href={href}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#7542b3] hover:underline inline"
+              className="text-[#9c5e76] hover:underline inline"
             >
               {proj}{' '}
               <span aria-hidden="true" className="inline-block whitespace-nowrap text-sm">
@@ -50,7 +50,7 @@ export const MemberProfile: React.FC = () => {
         <li key={idx}>
           <Link
             to={href}
-            className="text-[#7542b3] hover:underline inline"
+            className="text-[#9c5e76] hover:underline inline"
           >
             {proj}{' '}
             <span aria-hidden="true" className="inline-block whitespace-nowrap text-sm">
@@ -72,7 +72,7 @@ export const MemberProfile: React.FC = () => {
         <div className="pt-2 pb-6">
           <button
             onClick={() => navigate('/team')}
-            className="inline-flex items-center gap-1.5 text-[15px] sm:text-[17px] font-medium text-[#7542b3] hover:underline cursor-pointer"
+            className="inline-flex items-center gap-1.5 text-[15px] sm:text-[17px] font-medium text-[#9c5e76] hover:underline cursor-pointer"
           >
             <span>← All people</span>
           </button>
@@ -112,7 +112,7 @@ export const MemberProfile: React.FC = () => {
                   href="https://edpsych.umn.edu/hyejin-hwang"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#7542b3] font-medium hover:underline inline-flex items-center gap-1 text-[15px] sm:text-[16px]"
+                  className="text-[#9c5e76] font-medium hover:underline inline-flex items-center gap-1 text-[15px] sm:text-[16px]"
                 >
                   <span>University profile</span>
                   <span aria-hidden="true" className="text-sm">↗</span>
@@ -121,7 +121,7 @@ export const MemberProfile: React.FC = () => {
               {member.email && (
                 <a
                   href={`mailto:${member.email}`}
-                  className="text-[#7542b3] font-medium hover:underline inline-flex items-center gap-1 text-[15px] sm:text-[16px]"
+                  className="text-[#9c5e76] font-medium hover:underline inline-flex items-center gap-1 text-[15px] sm:text-[16px]"
                 >
                   <span>{member.email}</span>
                   <span aria-hidden="true" className="text-sm">↗</span>
@@ -165,7 +165,7 @@ export const MemberProfile: React.FC = () => {
                 <div>
                   <Link
                     to="/research"
-                    className="text-[#7542b3] hover:underline inline-flex items-center gap-1 text-[16px] font-medium"
+                    className="text-[#9c5e76] hover:underline inline-flex items-center gap-1 text-[16px] font-medium"
                   >
                     <span>See the research project page</span>
                     <span aria-hidden="true" className="text-sm">↗</span>

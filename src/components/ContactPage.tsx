@@ -9,7 +9,7 @@ export const ContactPage: React.FC = () => {
       <main className="w-full max-w-[820px] mx-auto flex flex-col space-y-7 sm:space-y-8">
         {/* Section Intro */}
         <div className="space-y-4">
-          <p className="text-[14px] sm:text-[15px] font-normal text-[#8e75ad] tracking-normal mb-1">
+          <p className="text-[14px] sm:text-[15px] font-normal text-[#a47185] tracking-normal mb-1">
             Contact information
           </p>
 
@@ -23,7 +23,7 @@ export const ContactPage: React.FC = () => {
           </p>
 
           {/* Contact Facts: dl grid with Email & Location */}
-          <div className="bg-[#faf9fc] rounded-2xl p-6 sm:p-7 border border-stone-200/80 mt-4">
+          <div className="bg-[#fbf8f9] rounded-2xl p-6 sm:p-7 border border-stone-200/80 mt-4">
             <dl className="grid grid-cols-[80px_minmax(0,1fr)] sm:grid-cols-[100px_minmax(0,1fr)] gap-x-4 gap-y-3 m-0">
               <dt className="text-[16px] text-[#76737c] font-medium leading-[1.4]">
                 Email
@@ -31,7 +31,7 @@ export const ContactPage: React.FC = () => {
               <dd className="m-0 text-[16px] leading-[1.4]">
                 <a
                   href={`mailto:${LAB_INFO.email}`}
-                  className="text-[#7542b3] font-semibold hover:underline"
+                  className="text-[#9c5e76] font-semibold hover:underline"
                 >
                   {LAB_INFO.email}
                 </a>
@@ -67,7 +67,7 @@ export const ContactPage: React.FC = () => {
                   href="https://edpsych.umn.edu/academics"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#7542b3] font-medium hover:underline inline-flex items-center gap-1"
+                  className="text-[#9c5e76] font-medium hover:underline inline-flex items-center gap-1"
                 >
                   <span>department website</span>
                   <span className="text-xs font-semibold" aria-hidden="true">↗</span>
@@ -83,7 +83,7 @@ export const ContactPage: React.FC = () => {
             <p className="m-0 pt-1">
               <Link
                 to="/team/hyejin-hwang#advising"
-                className="text-[#7542b3] font-semibold hover:underline inline-flex items-center gap-1"
+                className="text-[#9c5e76] font-semibold hover:underline inline-flex items-center gap-1"
               >
                 <span>See Dr. Hwang’s statements about advising and mentoring</span>
                 <span className="text-sm" aria-hidden="true">↗</span>

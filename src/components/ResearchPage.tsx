@@ -84,7 +84,7 @@ export const ResearchPage: React.FC = () => {
           {/* Header Block with Apple-style floating text entrance */}
           <div>
             <p
-              className={`text-[14px] sm:text-[15px] font-normal text-[#8e75ad] tracking-normal mb-1.5 transition-all duration-800 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+              className={`text-[14px] sm:text-[15px] font-normal text-[#a47185] tracking-normal mb-1.5 transition-all duration-800 ease-[cubic-bezier(0.16,1,0.3,1)] ${
                 heroVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'
               }`}
               style={{ transitionDelay: '80ms' }}
@@ -112,14 +112,14 @@ export const ResearchPage: React.FC = () => {
               <ol className="list-decimal pl-6 space-y-5 text-[18px] sm:text-[20px] text-stone-800 leading-relaxed font-normal">
                 <li className="pl-1">
                   We investigate{' '}
-                  <strong className="font-semibold text-[#7542b3]">
+                  <strong className="font-semibold text-[#9c5e76]">
                     developmental processes
                   </strong>{' '}
                   of reading comprehension and content knowledge.
                 </li>
                 <li className="pl-1">
                   We investigate{' '}
-                  <strong className="font-semibold text-[#a43e8c]">
+                  <strong className="font-semibold text-[#a8647e]">
                     instructional approaches
                   </strong>{' '}
                   to support reading comprehension and content knowledge,
@@ -152,7 +152,7 @@ export const ResearchPage: React.FC = () => {
           <button
             type="button"
             onClick={scrollToProjects}
-            className="flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-stone-200/90 bg-white hover:border-[#7542b3]/40 hover:bg-[#f1e7fa]/40 text-[#736e79] hover:text-[#7542b3] transition-all cursor-pointer select-none group shadow-2xs"
+            className="flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-stone-200/90 bg-white hover:border-[#9c5e76]/40 hover:bg-[#f6e9ee]/60 text-[#7a6d72] hover:text-[#9c5e76] transition-all cursor-pointer select-none group shadow-2xs"
             aria-label="Scroll down to Current Research Projects"
             title="Current Research Projects"
           >
@@ -191,7 +191,7 @@ export const ResearchPage: React.FC = () => {
                 }`}
                 style={{ transitionDelay: '200ms' }}
               >
-                <div className="pb-3 border-b-2 border-[#7542b3]">
+                <div className="pb-3 border-b-2 border-[#9c5e76]">
                   <h3 className="text-xl sm:text-2xl font-bold text-stone-900 tracking-tight">
                     Developmental Processes (Line 1)
                   </h3>
@@ -209,16 +209,16 @@ export const ResearchPage: React.FC = () => {
                           projectsVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-7'
                         } ${
                           isTarget
-                            ? 'bg-[#f1e7fa]/40 px-4 -mx-4 rounded-xl'
+                            ? 'bg-[#f6e9ee]/55 px-4 -mx-4 rounded-xl'
                             : 'hover:bg-stone-50/70 hover:px-3 hover:-mx-3 rounded-xl'
                         }`}
                         style={{ transitionDelay: `${itemDelay}ms` }}
                       >
                         <div className="flex items-baseline gap-3 mb-2">
-                          <span className="text-sm sm:text-base font-bold text-[#7542b3] shrink-0 font-mono transition-transform duration-300 group-hover:scale-105">
+                          <span className="text-sm sm:text-base font-bold text-[#9c5e76] shrink-0 font-mono transition-transform duration-300 group-hover:scale-105">
                             {project.number < 10 ? `0${project.number}` : project.number}
                           </span>
-                          <h4 className="text-lg sm:text-xl font-bold text-stone-900 tracking-tight leading-snug group-hover:text-[#7542b3] transition-colors duration-300">
+                          <h4 className="text-lg sm:text-xl font-bold text-stone-900 tracking-tight leading-snug group-hover:text-[#9c5e76] transition-colors duration-300">
                             {project.title}
                           </h4>
                         </div>
@@ -260,7 +260,7 @@ export const ResearchPage: React.FC = () => {
                           projectsVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-7'
                         } ${
                           isTarget
-                            ? 'bg-[#f1e7fa]/40 px-4 -mx-4 rounded-xl'
+                            ? 'bg-[#f6e9ee]/55 px-4 -mx-4 rounded-xl'
                             : 'hover:bg-stone-50/70 hover:px-3 hover:-mx-3 rounded-xl'
                         }`}
                         style={{ transitionDelay: `${itemDelay}ms` }}

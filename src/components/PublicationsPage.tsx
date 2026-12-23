@@ -10,13 +10,13 @@ export const PublicationsPage: React.FC = () => {
           </h1>
         </div>
 
-        <div className="pb-2 border-b border-[#ebe9ee]">
+        <div className="pb-2 border-b border-[#e9e1e4]">
           <div className="publication-source">
             <a
               href="https://scholar.google.com/citations?user=awkmUXgAAAAJ&hl=ko&oi=ao"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-[25px] font-semibold text-[#7542b3] hover:underline"
+              className="inline-flex items-center gap-1 text-[25px] font-semibold text-[#9c5e76] hover:underline"
             >
               <span>Google Scholar</span>
               <span aria-hidden="true">↗</span>

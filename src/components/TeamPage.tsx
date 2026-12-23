@@ -77,40 +77,11 @@ export const TeamPage: React.FC = () => {
   };
 
   return (
-    <div className="relative bg-[#faf9fc] text-stone-900 pb-16 lg:pb-6">
-      {/* Desktop Floating Member Nav matching reference site (isolated in right gutter) */}
-      <nav
-        aria-label="Team members"
-        className="fixed right-2 sm:right-3 xl:right-6 2xl:right-8 top-1/2 -translate-y-1/2 z-40 hidden xl:flex flex-col gap-1 bg-white/95 backdrop-blur-md p-2 rounded-2xl border border-[#e8e4ec] shadow-[0_5px_18px_rgba(48,33,60,0.06)] w-[140px] xl:w-[148px]"
-      >
-        {navItems.map((item, idx) => {
-          const isActive = activeSection === idx;
-          return (
-            <button
-              key={idx}
-              onClick={() => scrollToSection(item.id, idx)}
-              aria-current={isActive}
-              className={`flex items-center gap-2 text-xs transition-all cursor-pointer text-left px-2.5 py-1.5 rounded-xl ${
-                isActive
-                  ? 'bg-[#f1e7fa] text-[#7542b3] font-semibold'
-                  : 'text-[#736e79] hover:text-stone-900 hover:bg-stone-50 font-normal'
-              }`}
-            >
-              <span
-                className={`w-1.5 h-1.5 rounded-full transition-all shrink-0 ${
-                  isActive ? 'bg-[#7542b3] scale-110' : 'bg-[#d6d2d8]'
-                }`}
-              />
-              <span className="truncate">{item.label}</span>
-            </button>
-          );
-        })}
-      </nav>
-
+    <div className="relative bg-[#fbf8f9] text-stone-900 pb-16 lg:pb-6">
       {/* Mobile/Tablet/Smaller Laptop Floating Member Nav */}
       <nav
         aria-label="Team members"
-        className="fixed bottom-3 left-1/2 -translate-x-1/2 z-40 flex xl:hidden items-center gap-1 bg-white/95 backdrop-blur-md px-2.5 py-1.5 rounded-full border border-[#e8e4ec] shadow-[0_4px_20px_rgba(48,33,60,0.1)] max-w-[calc(100%-24px)] overflow-x-auto"
+        className="fixed bottom-3 left-1/2 -translate-x-1/2 z-40 flex xl:hidden items-center gap-1 bg-white/95 backdrop-blur-md px-2.5 py-1.5 rounded-full border border-[#e9e1e4] shadow-[0_4px_20px_rgba(72,43,55,0.1)] max-w-[calc(100%-24px)] overflow-x-auto"
       >
         {navItems.map((item, idx) => {
           const isActive = activeSection === idx;
@@ -121,8 +92,8 @@ export const TeamPage: React.FC = () => {
               aria-current={isActive}
               className={`px-2.5 py-1 text-xs whitespace-nowrap rounded-full transition-all cursor-pointer ${
                 isActive
-                  ? 'bg-[#f1e7fa] text-[#7542b3] font-semibold'
-                  : 'text-[#736e79] hover:text-stone-900 font-normal'
+                  ? 'bg-[#f6e9ee] text-[#9c5e76] font-semibold'
+                  : 'text-[#7a6d72] hover:text-stone-900 font-normal'
               }`}
             >
               {item.label}
@@ -159,7 +130,7 @@ export const TeamPage: React.FC = () => {
               <div className="p-6 sm:p-8 lg:p-10 flex flex-col justify-between space-y-4">
                 <div className="space-y-3">
                   <div>
-                    <span className="text-xs sm:text-sm text-[#7542b3] font-semibold block mb-1">
+                    <span className="text-xs sm:text-sm text-[#9c5e76] font-semibold block mb-1">
                       Lab director · Assistant Professor
                     </span>
                     <h3 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-stone-900 tracking-tight leading-tight">
@@ -179,7 +150,7 @@ export const TeamPage: React.FC = () => {
                 <div className="pt-4 border-t border-stone-200/80 flex items-center gap-6 text-sm sm:text-base">
                   <button
                     onClick={() => navigate(`/team/${director.id}`)}
-                    className="inline-flex items-center gap-1.5 font-semibold text-[#7542b3] hover:underline cursor-pointer"
+                    className="inline-flex items-center gap-1.5 font-semibold text-[#9c5e76] hover:underline cursor-pointer"
                   >
                     <span>Meet HyeJin</span>
                     <span className="text-sm" aria-hidden="true">↗</span>
@@ -202,7 +173,7 @@ export const TeamPage: React.FC = () => {
             <div className="flex justify-center pt-2">
               <button
                 onClick={() => scrollToSection('sec-yulu-sun')}
-                className="flex items-center justify-center min-h-[32px] text-[28px] leading-none text-[#9b96a1] hover:text-[#7542b3] transition-colors cursor-pointer select-none"
+                className="flex items-center justify-center min-h-[32px] text-[28px] leading-none text-[#9e9196] hover:text-[#9c5e76] transition-colors cursor-pointer select-none"
                 aria-label="Next: Yulu"
               >
                 <span aria-hidden="true">⌄</span>
@@ -237,7 +208,7 @@ export const TeamPage: React.FC = () => {
                 <div className="p-6 sm:p-8 lg:p-10 flex flex-col justify-between space-y-4">
                   <div className="space-y-3">
                     <div>
-                      <span className="text-xs sm:text-sm text-[#7542b3] font-semibold block mb-1">
+                      <span className="text-xs sm:text-sm text-[#9c5e76] font-semibold block mb-1">
                         Ph.D. student
                       </span>
                       <h3 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-stone-900 tracking-tight leading-tight">
@@ -256,7 +227,7 @@ export const TeamPage: React.FC = () => {
                   <div className="pt-4 border-t border-stone-200/80 flex items-center gap-6 text-sm sm:text-base">
                     <button
                       onClick={() => navigate(`/team/${member.id}`)}
-                      className="inline-flex items-center gap-1.5 font-semibold text-[#7542b3] hover:underline cursor-pointer"
+                      className="inline-flex items-center gap-1.5 font-semibold text-[#9c5e76] hover:underline cursor-pointer"
                     >
                       <span>Meet {member.name.split(' ')[0]}</span>
                       <span className="text-sm" aria-hidden="true">↗</span>
@@ -269,7 +240,7 @@ export const TeamPage: React.FC = () => {
               <div className="flex justify-center pt-2">
                 <button
                   onClick={() => scrollToSection('sec-jianjian-wu')}
-                  className="flex items-center justify-center min-h-[32px] text-[28px] leading-none text-[#9b96a1] hover:text-[#7542b3] transition-colors cursor-pointer select-none"
+                  className="flex items-center justify-center min-h-[32px] text-[28px] leading-none text-[#9e9196] hover:text-[#9c5e76] transition-colors cursor-pointer select-none"
                   aria-label="Next: Jianjian"
                 >
                   <span aria-hidden="true">⌄</span>
@@ -310,7 +281,7 @@ export const TeamPage: React.FC = () => {
                   <div className="p-6 sm:p-8 lg:p-10 flex flex-col justify-between space-y-4">
                     <div className="space-y-3">
                       <div>
-                        <span className="text-xs sm:text-sm text-[#7542b3] font-semibold block mb-1">
+                        <span className="text-xs sm:text-sm text-[#9c5e76] font-semibold block mb-1">
                           Master’s student
                         </span>
                         <h3 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-stone-900 tracking-tight leading-tight">
@@ -329,7 +300,7 @@ export const TeamPage: React.FC = () => {
                     <div className="pt-4 border-t border-stone-200/80 flex items-center gap-6 text-sm sm:text-base">
                       <button
                         onClick={() => navigate(`/team/${member.id}`)}
-                        className="inline-flex items-center gap-1.5 font-semibold text-[#7542b3] hover:underline cursor-pointer"
+                        className="inline-flex items-center gap-1.5 font-semibold text-[#9c5e76] hover:underline cursor-pointer"
                       >
                         <span>Meet {member.name.split(' ')[0]}</span>
                         <span className="text-sm" aria-hidden="true">↗</span>
@@ -342,7 +313,7 @@ export const TeamPage: React.FC = () => {
                 <div className="flex justify-center pt-2">
                   <button
                     onClick={() => scrollToSection(nextTargetId)}
-                    className="flex items-center justify-center min-h-[32px] text-[28px] leading-none text-[#9b96a1] hover:text-[#7542b3] transition-colors cursor-pointer select-none"
+                    className="flex items-center justify-center min-h-[32px] text-[28px] leading-none text-[#9e9196] hover:text-[#9c5e76] transition-colors cursor-pointer select-none"
                     aria-label={`Next: ${nextLabel}`}
                   >
                     <span aria-hidden="true">⌄</span>
@@ -378,14 +349,14 @@ export const TeamPage: React.FC = () => {
                     className="bg-[#fbfbfd] p-6 rounded-2xl border border-stone-200/80 space-y-2 shadow-xs"
                   >
                     <div className="flex items-start gap-2.5">
-                      <Building2 className="w-5 h-5 text-[#9174bc] shrink-0 mt-0.5" />
+                      <Building2 className="w-5 h-5 text-[#ab7187] shrink-0 mt-0.5" />
                       <h4 className="font-bold text-base text-stone-900 leading-snug">
                         {lab.link ? (
                           <a
                             href={lab.link}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="hover:text-[#7542b3] transition-colors hover:underline block"
+                            className="hover:text-[#9c5e76] transition-colors hover:underline block"
                           >
                             <span className="inline-flex items-center gap-1">
                               <span>{lab.name}</span>
@@ -439,7 +410,7 @@ export const TeamPage: React.FC = () => {
                           href={alumnus.link}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-stone-900 underline underline-offset-3 hover:text-[#9174bc] transition-colors"
+                          className="text-stone-900 underline underline-offset-3 hover:text-[#ab7187] transition-colors"
                         >
                           {alumnus.name}
                         </a>
@@ -471,7 +442,7 @@ export const TeamPage: React.FC = () => {
                           href={collab.link}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-stone-900 underline underline-offset-3 hover:text-[#9174bc] transition-colors"
+                          className="text-stone-900 underline underline-offset-3 hover:text-[#ab7187] transition-colors"
                         >
                           {collab.name}
                         </a>

@@ -28,7 +28,7 @@ export const HomePage: React.FC = () => {
     <div className="home-page w-full text-[#1d1d1f] font-sans overflow-x-hidden">
       <style>{`
         .lilac-apple-gradient {
-          background: linear-gradient(90deg, #886eb0 0%, #9a82be 25%, #b098c7 50%, #c5a0c3 75%, #d1adca 100%);
+          background: linear-gradient(90deg, #9d6379 0%, #b2778e 25%, #c68da3 50%, #d4a0b4 75%, #dfb0c1 100%);
           -webkit-background-clip: text;
           -webkit-text-fill-color: transparent;
           display: inline-block;
@@ -93,7 +93,7 @@ export const HomePage: React.FC = () => {
 
         .ref-about-main .about-intro > .eyebrow {
           font-size: 14.5px;
-          color: #8e75ad;
+          color: #a47185;
           margin: 0 0 6px;
           font-weight: 400;
           letter-spacing: 0.01em;
@@ -159,7 +159,7 @@ export const HomePage: React.FC = () => {
       `}</style>
 
       {/* Section 1: Hero (Logo, acronym subtitle, and lab explanation all visible immediately on load) */}
-      <section className="min-h-[calc(100svh-124px)] sm:min-h-[calc(100svh-120px)] bg-white selection:bg-[#f3eaff] selection:text-[#532b8e] w-full flex flex-col justify-center items-center px-5 sm:px-8 relative">
+      <section className="min-h-[calc(100svh-124px)] sm:min-h-[calc(100svh-120px)] bg-white selection:bg-[#f5e4ea] selection:text-[#5f3646] w-full flex flex-col justify-center items-center px-5 sm:px-8 relative">
         <div
           className={`relative z-10 w-[min(92%,1140px)] mx-auto flex flex-col items-center justify-center text-center my-auto py-8 pb-16 transition-all duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
             heroLoaded
@@ -180,11 +180,11 @@ export const HomePage: React.FC = () => {
           </h1>
 
           {/* Acronym subtitle */}
-          <p className="text-[clamp(19px,2.1vw,26px)] text-[#33313b] font-medium tracking-tight leading-snug text-center mt-2 sm:mt-2.5 m-0">
-            <span className="font-bold text-[#886eb0]">LI</span>teracy,{' '}
-            <span className="font-bold text-[#9a82be]">LA</span>nguage, and{' '}
-            <span className="font-bold text-[#b098c7]">C</span>ontent Learning in Education{' '}
-            <span className="font-bold text-[#c5a0c3]">S</span>ciences.
+          <p className="text-[clamp(19px,2.1vw,26px)] text-[#3b3337] font-medium tracking-tight leading-snug text-center mt-2 sm:mt-2.5 m-0">
+            <span className="font-bold text-[#9d6379]">LI</span>teracy,{' '}
+            <span className="font-bold text-[#b2778e]">LA</span>nguage, and{' '}
+            <span className="font-bold text-[#c68da3]">C</span>ontent Learning in Education{' '}
+            <span className="font-bold text-[#d4a0b4]">S</span>ciences.
           </p>
 
           {/* Explanation statement visible immediately on first load */}
@@ -200,7 +200,7 @@ export const HomePage: React.FC = () => {
           type="button"
           onClick={() => scrollToSection('about-lab', 80)}
           aria-label="Scroll down to learn more about the lab"
-          className={`absolute bottom-5 sm:bottom-7 left-1/2 -translate-x-1/2 flex flex-col items-center cursor-pointer text-[#886eb0] transition-all duration-700 ease-out ${
+          className={`absolute bottom-5 sm:bottom-7 left-1/2 -translate-x-1/2 flex flex-col items-center cursor-pointer text-[#a87086] transition-all duration-700 ease-out ${
             heroLoaded
               ? 'opacity-100 translate-y-0 hover:scale-105'
               : 'opacity-0 translate-y-2'
@@ -245,12 +245,12 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* Section 2: Learn more about the lab content */}
-      <div id="about-lab" className="w-full bg-[#faf9f6] border-t border-stone-200/70 scroll-mt-20">
+      <div id="about-lab" className="w-full bg-[#fbf8f8] border-t border-stone-200/70 scroll-mt-20">
         <div className="ref-about-main w-[min(92%,1240px)] mx-auto px-6 sm:px-8 lg:px-10">
           <div className="pdf-document about-document">
             {/* About Intro (What We Do) */}
             <div className="about-intro">
-              <p className="eyebrow text-[14px] sm:text-[15px] font-normal text-[#8e75ad] tracking-normal mb-1.5">
+              <p className="eyebrow text-[14px] sm:text-[15px] font-normal text-[#a47185] tracking-normal mb-1.5">
                 Learn more about the lab
               </p>
               <h1>What We Do:</h1>
@@ -286,7 +286,7 @@ export const HomePage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => scrollToSection('guiding-principles', 100)}
-                  className="flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-stone-200/90 bg-white hover:border-[#7542b3]/40 hover:bg-[#f1e7fa]/40 text-[#736e79] hover:text-[#7542b3] transition-all cursor-pointer select-none group shadow-2xs"
+                  className="flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-stone-200/90 bg-white hover:border-[#9c5e76]/40 hover:bg-[#f6e9ee]/60 text-[#7a6d72] hover:text-[#9c5e76] transition-all cursor-pointer select-none group shadow-2xs"
                   aria-label="Scroll down to Guiding Principles"
                   title="Guiding Principles"
                 >
@@ -306,7 +306,7 @@ export const HomePage: React.FC = () => {
               <div className="space-y-6 sm:space-y-8 w-full">
                 {/* Item 01 */}
                 <div className="border-b border-stone-200/70 pb-6 sm:pb-7 flex flex-col sm:flex-row sm:items-baseline gap-2.5 sm:gap-6">
-                  <span className="font-mono text-sm sm:text-base font-bold text-[#9174bc] shrink-0">
+                  <span className="font-mono text-sm sm:text-base font-bold text-[#ab7187] shrink-0">
                     01
                   </span>
                   <div className="space-y-1.5 flex-1">
@@ -321,7 +321,7 @@ export const HomePage: React.FC = () => {
 
                 {/* Item 02 */}
                 <div className="border-b border-stone-200/70 pb-6 sm:pb-7 flex flex-col sm:flex-row sm:items-baseline gap-2.5 sm:gap-6">
-                  <span className="font-mono text-sm sm:text-base font-bold text-[#9174bc] shrink-0">
+                  <span className="font-mono text-sm sm:text-base font-bold text-[#ab7187] shrink-0">
                     02
                   </span>
                   <div className="space-y-1.5 flex-1">
@@ -336,7 +336,7 @@ export const HomePage: React.FC = () => {
 
                 {/* Item 03 */}
                 <div className="border-b border-stone-200/70 pb-6 sm:pb-7 flex flex-col sm:flex-row sm:items-baseline gap-2.5 sm:gap-6">
-                  <span className="font-mono text-sm sm:text-base font-bold text-[#9174bc] shrink-0">
+                  <span className="font-mono text-sm sm:text-base font-bold text-[#ab7187] shrink-0">
                     03
                   </span>
                   <div className="space-y-1.5 flex-1">
@@ -351,7 +351,7 @@ export const HomePage: React.FC = () => {
 
                 {/* Item 04 */}
                 <div className="pb-6 sm:pb-7 flex flex-col sm:flex-row sm:items-baseline gap-2.5 sm:gap-6">
-                  <span className="font-mono text-sm sm:text-base font-bold text-[#9174bc] shrink-0">
+                  <span className="font-mono text-sm sm:text-base font-bold text-[#ab7187] shrink-0">
                     04
                   </span>
                   <div className="space-y-1.5 flex-1">

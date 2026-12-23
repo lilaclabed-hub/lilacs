@@ -1,25 +1,19 @@
 import React from 'react';
 
 export const LilacFlower: React.FC<{ className?: string; color?: string }> = ({
-  className = 'w-[30px] h-[30px]',
-  color = '#9773c1',
+  className = 'w-[38px] h-[38px]',
 }) => {
   return (
-    <svg
-      className={`${className} shrink-0`}
-      viewBox="0 0 48 48"
+    <span
+      className={`inline-flex items-center justify-center overflow-hidden shrink-0 ${className}`}
       aria-hidden="true"
-      style={{ color }}
     >
-      <g fill="currentColor">
-        <ellipse cx="24" cy="13" rx="7" ry="12" />
-        <ellipse cx="24" cy="13" rx="7" ry="12" transform="rotate(72 24 24)" />
-        <ellipse cx="24" cy="13" rx="7" ry="12" transform="rotate(144 24 24)" />
-        <ellipse cx="24" cy="13" rx="7" ry="12" transform="rotate(216 24 24)" />
-        <ellipse cx="24" cy="13" rx="7" ry="12" transform="rotate(288 24 24)" />
-      </g>
-      <circle cx="24" cy="24" r="4" fill="#faf9f6" />
-    </svg>
+      <img
+        src="./assets/aistudio/Gemini_Generated_Image_f2ca50c3b8a71ef9_361806c2.jpeg"
+        alt=""
+        className="w-full h-full object-contain scale-[2.3] mix-blend-multiply pointer-events-none select-none"
+      />
+    </span>
   );
 };
 
@@ -29,7 +23,7 @@ export const LilacBrandMark: React.FC<{
   isFooter?: boolean;
 }> = ({
   className = '',
-  flowerClass = 'w-[28px] h-[28px] sm:w-[30px] sm:h-[30px]',
+  flowerClass = 'w-[36px] h-[36px] sm:w-[40px] sm:h-[40px]',
   isFooter = false,
 }) => {
   return (
@@ -38,7 +32,7 @@ export const LilacBrandMark: React.FC<{
         isFooter ? 'text-[17px]' : 'text-[25px] sm:text-[26px]'
       } ${className}`}
     >
-      <LilacFlower className={isFooter ? 'w-[30px] h-[30px]' : flowerClass} />
+      <LilacFlower className={isFooter ? 'w-[34px] h-[34px]' : flowerClass} />
       <span>
         <span>LILAC</span>
         {/* S도 검정색으로 */}

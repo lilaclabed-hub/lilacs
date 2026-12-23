@@ -8,10 +8,10 @@ export const Header: React.FC = () => {
   const navigate = useNavigate();
   const location = useLocation();
 
-  // Meet our team · Explore research projects · See publications · Contact information
+  // Meet our team · Current research projects · See publications · Contact information
   const navLinks = [
     { to: '/team', label: 'Meet our team' },
-    { to: '/research', label: 'Explore research projects' },
+    { to: '/research', label: 'Current research projects' },
     { to: '/publications', label: 'See publications' },
     { to: '/contact', label: 'Contact information' },
   ];
@@ -26,7 +26,7 @@ export const Header: React.FC = () => {
           className="inline-flex items-center gap-[9px] font-sans font-bold text-[#1d1d1f] tracking-[-0.05em] text-[25px] sm:text-[26px] select-none whitespace-nowrap cursor-pointer transition-opacity hover:opacity-90"
           aria-label="LILACS Lab home"
         >
-          <LilacFlower className="w-[28px] h-[28px] sm:w-[30px] sm:h-[30px]" />
+          <LilacFlower className="w-[36px] h-[36px] sm:w-[40px] sm:h-[40px]" />
           <span>
             <span>LILAC</span>
             <span className="text-[#1d1d1f]">S</span>
@@ -46,7 +46,7 @@ export const Header: React.FC = () => {
                 to={link.to}
                 className={`relative py-3 transition-colors whitespace-nowrap ${
                   isActive
-                    ? 'text-[#9174bc] font-semibold'
+                    ? 'text-[#ab7187] font-semibold'
                     : 'hover:text-stone-950 text-stone-700'
                 }`}
               >
@@ -54,7 +54,7 @@ export const Header: React.FC = () => {
                 {isActive && (
                   <span
                     className="absolute bottom-0 left-1/2 -translate-x-1/2 w-7 h-[2.5px] rounded-full"
-                    style={{ backgroundColor: '#9174bc' }}
+                    style={{ backgroundColor: '#ab7187' }}
                   />
                 )}
               </NavLink>
@@ -90,7 +90,7 @@ export const Header: React.FC = () => {
               className={({ isActive }) =>
                 `block px-3 py-2 text-base rounded-xl transition-colors ${
                   isActive
-                    ? 'bg-purple-50 text-[#9174bc] font-bold'
+                    ? 'bg-[#f8eff3] text-[#ab7187] font-bold'
                     : 'text-stone-700 hover:bg-stone-50'
                 }`
               }

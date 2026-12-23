@@ -22,16 +22,16 @@ export default function App() {
   return (
     <Router>
       <ScrollToTop />
-      <div className="min-h-screen flex flex-col bg-[#faf9f6] text-stone-900 selection:bg-purple-200 selection:text-purple-900">
+      <div className="min-h-screen flex flex-col bg-[#fbf8f8] text-stone-900 selection:bg-[#f2dde5] selection:text-[#583342]">
         {/* Site Move Announcement Banner */}
         <div
           role="status"
           aria-live="polite"
-          className="w-full bg-[#f4effa] border-b border-[#e2d7f0] px-4 py-2.5 text-center"
+          className="w-full bg-[#f8f0f3] border-b border-[#e7d7de] px-4 py-2.5 text-center"
         >
-          <p className="max-w-[1140px] mx-auto text-[13.5px] sm:text-[14px] font-medium text-[#4a3668] leading-snug">
+          <p className="max-w-[1140px] mx-auto text-[13.5px] sm:text-[14px] font-medium text-[#5a3b47] leading-snug">
             Our lab webpage is moving from here to be nested under a{' '}
-            <span className="font-semibold text-[#3a2658]">.umn.edu</span> URL. We will update you about the new webpage when available. Thanks!
+            <span className="font-semibold text-[#462a35]">.umn.edu</span> URL. We will update you about the new webpage when available. Thanks!
           </p>
         </div>
 

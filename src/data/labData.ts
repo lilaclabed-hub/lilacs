@@ -380,6 +380,12 @@ export const COLLABORATORS: CollaboratorPerson[] = [
     affiliation: 'University of Minnesota',
   },
   {
+    name: 'M. Y. Savana Bak, Ph.D.',
+    title: 'Associate Professor',
+    affiliation: 'University of Minnesota',
+    link: 'https://edpsych.umn.edu/my-savana-bak',
+  },
+  {
     name: 'Crystal N. Wise, Ph.D.',
     title: 'Assistant Professor',
     affiliation: 'University of Minnesota',
