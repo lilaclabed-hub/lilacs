@@ -9,11 +9,7 @@ export const ContactPage: React.FC = () => {
       <main className="w-full max-w-[820px] mx-auto flex flex-col space-y-7 sm:space-y-8">
         {/* Section Intro */}
         <div className="space-y-4">
-          <p className="text-[14px] sm:text-[15px] font-normal text-[#a47185] tracking-normal mb-1">
-            Contact information
-          </p>
-
-          <h1 className="text-[clamp(34px,3.6vw,48px)] font-bold text-[#1d1d1f] tracking-tight leading-[1.08] m-0">
+          <h1 className="text-[30px] font-bold text-[#1d1d1f] tracking-tight leading-[1.08] m-0">
             Contact
           </h1>
           <p className="text-[17px] sm:text-[18px] text-[#45414b] leading-[1.6] m-0">
@@ -31,7 +27,7 @@ export const ContactPage: React.FC = () => {
               <dd className="m-0 text-[16px] leading-[1.4]">
                 <a
                   href={`mailto:${LAB_INFO.email}`}
-                  className="text-[#9c5e76] font-semibold hover:underline"
+                  className="text-[#1d1d1f] font-semibold hover:underline"
                 >
                   {LAB_INFO.email}
                 </a>
@@ -53,7 +49,7 @@ export const ContactPage: React.FC = () => {
 
         {/* Prospective graduate students section */}
         <section className="pt-2 border-t border-stone-200/80 space-y-3">
-          <h2 className="text-[clamp(22px,2vw,28px)] font-bold text-[#1d1d1f] tracking-tight m-0">
+          <h2 className="text-[30px] font-bold text-[#1d1d1f] tracking-tight m-0">
             Prospective graduate students
           </h2>
 

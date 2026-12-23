@@ -83,14 +83,6 @@ export const ResearchPage: React.FC = () => {
         <div className="max-w-[1140px] mx-auto px-8 sm:px-12 lg:px-16 xl:px-20 w-full my-auto space-y-6 sm:space-y-8">
           {/* Header Block with Apple-style floating text entrance */}
           <div>
-            <p
-              className={`text-[14px] sm:text-[15px] font-normal text-[#a47185] tracking-normal mb-1.5 transition-all duration-800 ease-[cubic-bezier(0.16,1,0.3,1)] ${
-                heroVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'
-              }`}
-              style={{ transitionDelay: '80ms' }}
-            >
-              Explore research projects
-            </p>
             <h1
               className={`text-3xl sm:text-4xl lg:text-[46px] font-bold text-stone-900 tracking-tight leading-tight transition-all duration-900 ease-[cubic-bezier(0.16,1,0.3,1)] ${
                 heroVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-7'
