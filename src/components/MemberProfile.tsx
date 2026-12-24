@@ -15,9 +15,6 @@ export const MemberProfile: React.FC = () => {
           <h1 className="text-3xl sm:text-4xl font-bold text-[#1d1d1f] tracking-tight m-0">
             Page not found
           </h1>
-          <p className="text-[16px] text-[#626269] leading-relaxed m-0">
-            This team member profile is no longer available.
-          </p>
           <div className="pt-2">
             <button
               onClick={() => navigate('/team')}
