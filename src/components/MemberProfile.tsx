@@ -6,7 +6,30 @@ export const MemberProfile: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
 
-  const member = TEAM_MEMBERS.find((m) => m.id === id) || TEAM_MEMBERS[0];
+  const member = TEAM_MEMBERS.find((m) => m.id === id);
+
+  if (!member) {
+    return (
+      <div className="min-h-[calc(100svh-120px)] bg-white text-[#1d1d1f] flex flex-col items-center justify-center px-6 py-24 text-center">
+        <div className="max-w-[480px] space-y-4">
+          <h1 className="text-3xl sm:text-4xl font-bold text-[#1d1d1f] tracking-tight m-0">
+            Page not found
+          </h1>
+          <p className="text-[16px] text-[#626269] leading-relaxed m-0">
+            This team member profile is no longer available.
+          </p>
+          <div className="pt-2">
+            <button
+              onClick={() => navigate('/team')}
+              className="inline-flex items-center gap-1.5 text-[15px] sm:text-[16px] font-medium text-[#9c5e76] hover:underline cursor-pointer"
+            >
+              <span>← Back to team</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   // Helper for project links matching the reference site
   const renderProjectItem = (proj: string, idx: number) => {
